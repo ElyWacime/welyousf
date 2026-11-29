@@ -23,6 +23,7 @@ kind: Service
 metadata:
   name: playground
 spec:
+  type: LoadBalancer
   selector:
     app: playground
   ports:
